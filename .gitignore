@@ -1,0 +1,20 @@
+# PocketBase data directory
+pb_data/
+
+# PocketBase binary
+pocketbase
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
